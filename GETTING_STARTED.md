@@ -120,6 +120,9 @@ Other things you can type:
 |---|---|
 | `/job paste` | paste several job pages you copied from any site; Claude prepares them all |
 | `/job linkedin` | Claude works LinkedIn jobs in your own Chrome (only if you turned it on in setup; LinkedIn's rules do not allow automated tools and it can restrict an account) |
+| `/job caljobs` | Claude searches CalJOBS, California's state job bank, in your own Chrome and your own free CalJOBS account (asks once before turning it on) |
+| `/job uc` | the same for the University of California careers site (UC Berkeley, Davis, Santa Cruz and others) |
+| `/job workintexas` | the same for WorkInTexas, Texas's state job bank |
 | `/job variants` | make or update a base resume |
 | `/job inbox` | check Gmail for replies now |
 | `/job status` | where every application stands |
@@ -129,7 +132,12 @@ Other things you can type:
 Claude fills forms in its own built-in browser, so keep the Claude app open
 and its browser pane visible while it works. Sign in to a job site once
 inside that browser when it asks. Google Chrome with the Claude extension
-is only needed for `/job linkedin`.
+is only needed for `/job linkedin`, `/job caljobs`, `/job uc` and
+`/job workintexas`.
+
+New job sources (Science Careers, Nature Careers, and remote-job feeds such
+as Himalayas, Remote OK and Jobicy) are off until you ask: type `/job
+settings` and say, for example, "turn on Science Careers".
 
 ## What Claude will never do
 
